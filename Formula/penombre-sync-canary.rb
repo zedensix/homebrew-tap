@@ -3,7 +3,7 @@
 class PenombreSyncCanary < Formula
   desc "Tray app keeping local folders in two-way sync with a Penombre server"
   homepage "https://zedensix.com/penombre/docs/desktop"
-  version "1.8.72-canary.1"
+  version "1.8.72-canary.2"
   license "MIT"
 
   depends_on "rclone"
@@ -13,18 +13,18 @@ class PenombreSyncCanary < Formula
   on_macos do
     on_arm do
       url "https://github.com/zedensix/penombre/releases/download/v#{version}/penombre-sync-aarch64-apple-darwin.tar.gz"
-      sha256 "dca5e36a06fcb51e269010ddcd151b93c3161a67aff640e6c0cff26fd2050d16"
+      sha256 "e01c976a384436076b8a6364ed1646dbbe817a4e09b82eb20af6a5d84ed31e54"
     end
     on_intel do
       url "https://github.com/zedensix/penombre/releases/download/v#{version}/penombre-sync-x86_64-apple-darwin.tar.gz"
-      sha256 "1ac703e9a9b6c4efdf33e0aca372ab3de5bfe9064a517759c49b283347c1fcd9"
+      sha256 "c48a46d558784d191e03ab0f3988efd08518ccb3af2f505ba9625febc5870bab"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/zedensix/penombre/releases/download/v#{version}/penombre-sync-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ba8cf50dd20539ab86a8340b8cf963e84b94e038e61dfdd2cfa9fe6c6e8f0888"
+      sha256 "18131b0ab9cebdda8839c8a09b9ff1d6f9d92d16cfff07396f076fd994ea1f0c"
     end
   end
 
